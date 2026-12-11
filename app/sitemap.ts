@@ -1,31 +1,21 @@
 import type { MetadataRoute } from "next";
-import { siteConfig } from "@/lib/site";
 import { projects } from "@/lib/data/projects";
+import { siteConfig } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = siteConfig.url;
-  const now = new Date();
-  const routes = [
-    { path: "", priority: 1, changeFrequency: "weekly" as const },
-    { path: "/about", priority: 0.8, changeFrequency: "monthly" as const },
-    { path: "/projects", priority: 0.9, changeFrequency: "weekly" as const },
-    { path: "/services", priority: 0.8, changeFrequency: "monthly" as const },
-    { path: "/web-developer-kanpur", priority: 0.8, changeFrequency: "monthly" as const },
-    { path: "/web-application-development", priority: 0.8, changeFrequency: "monthly" as const },
-    { path: "/now", priority: 0.5, changeFrequency: "monthly" as const },
-    { path: "/uses", priority: 0.5, changeFrequency: "monthly" as const },
-    { path: "/contact", priority: 0.7, changeFrequency: "monthly" as const },
-    ...projects.map((project) => ({
-      path: `/projects/${project.slug}`,
-      priority: 0.8,
-      changeFrequency: "monthly" as const,
-    })),
+  const paths = [
+    "/",
+    "/about",
+    "/projects",
+    "/services",
+    "/web-developer-kanpur",
+    "/web-application-development",
+    "/now",
+    "/uses",
+    "/contact",
+    ...projects.map((project) => `/projects/${project.slug}`),
   ];
 
-  return routes.map((route) => ({
-    url: `${base}${route.path}`,
-    lastModified: now,
-    changeFrequency: route.changeFrequency,
-    priority: route.priority,
-  }));
+  // Omit lastModified until we have reliable content update dates for each page.
+  return paths.map((path) => ({ url: new URL(path, siteConfig.url).href }));
 }

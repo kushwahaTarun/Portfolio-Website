@@ -28,6 +28,7 @@ export const metadata: Metadata = {
     title: servicesTitle,
     description: servicesDescription,
     siteName: siteConfig.name,
+    images: [siteConfig.ogImage],
   },
 };
 

@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     title,
     description,
     siteName: siteConfig.name,
+    images: [siteConfig.ogImage],
   },
   twitter: {
     card: "summary_large_image",

@@ -4,12 +4,13 @@ import { Section } from "@/components/shared/Section";
 import { Contact } from "@/components/home/Contact";
 import { siteConfig } from "@/lib/site";
 
-const title = "Web Developer in Kanpur, India | Tarun Kushwaha";
+const pageTitle = "Freelance Web Developer in Kanpur";
+const title = `${pageTitle} — ${siteConfig.name}`;
 const description =
-  "Looking for a web developer in Kanpur? Tarun Kushwaha builds responsive websites and custom web applications with React, Next.js, TypeScript, and Node.js for businesses and product teams.";
+  "Tarun Kushwaha is a freelance web developer in Kanpur, Uttar Pradesh. Get help with a business website, a website redesign, or a custom React and Next.js app.";
 
 export const metadata: Metadata = {
-  title: "Web Developer in Kanpur, India",
+  title: pageTitle,
   description,
   alternates: { canonical: "/web-developer-kanpur" },
   openGraph: {
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
     title,
     description,
     siteName: siteConfig.name,
+    images: [siteConfig.ogImage],
   },
   twitter: {
     card: "summary_large_image",
@@ -55,14 +57,13 @@ export default function KanpurWebDeveloperPage() {
             Web development · Kanpur, Uttar Pradesh
           </p>
           <h1 className="mt-5 max-w-4xl text-balance text-4xl font-semibold tracking-tight md:text-6xl">
-            Web developer in Kanpur building modern websites and web applications.
+            Freelance web developer in Kanpur
           </h1>
           <p className="mt-7 max-w-3xl text-pretty text-lg leading-relaxed text-muted-foreground">
-            I&apos;m Tarun Kushwaha, a Senior React and Next.js developer based in
-            Kanpur, India. I work on responsive websites, custom web applications,
-            frontend engineering, and full-stack JavaScript products. I can
-            collaborate remotely with businesses, founders, and product teams in
-            Kanpur, across India, and internationally when the project is a good fit.
+            I&apos;m Tarun Kushwaha, a senior React and Next.js developer based in
+            Kanpur, Uttar Pradesh. I help businesses launch mobile-friendly websites,
+            redesign existing sites, and build custom web apps for workflows like
+            ordering or enquiries. I also work remotely with clients outside Kanpur.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/contact" className="rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background">
@@ -122,9 +123,9 @@ export default function KanpurWebDeveloperPage() {
             employment and confidentiality obligations.
           </p>
           <p className="mt-4 leading-relaxed text-muted-foreground">
-            If you need a website developer in Kanpur, a React developer, or help
-            planning a custom web application, send a short description of what
-            you are trying to build.
+            When you get in touch, tell me what customers should be able to do on
+            the site, whether you have an existing site, and when you hope to launch.
+            That helps me suggest a scope for a first version or a redesign.
           </p>
           <Link href="/contact" className="mt-6 inline-flex rounded-full border border-foreground/20 px-6 py-3 text-sm font-medium">
             Contact Tarun

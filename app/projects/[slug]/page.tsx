@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title,
       description,
       siteName: siteConfig.name,
+      images: [siteConfig.ogImage],
     },
     twitter: {
       card: "summary_large_image",

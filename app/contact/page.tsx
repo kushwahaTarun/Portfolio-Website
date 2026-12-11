@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     title: contactTitle,
     description: contactDescription,
     siteName: siteConfig.name,
+    images: [siteConfig.ogImage],
   },
 };
 
