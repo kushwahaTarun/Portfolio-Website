@@ -129,6 +129,13 @@ export function Hero() {
                 </SocialPill>
               </div>
             </motion.div>
+
+            <Link
+              href="/web-developer-kanpur"
+              className="mt-5 inline-block text-sm font-medium text-foreground underline underline-offset-4"
+            >
+              Explore freelance web development in Kanpur
+            </Link>
           </div>
 
           {/* Right: Visual stack */}
