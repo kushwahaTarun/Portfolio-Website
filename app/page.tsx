@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Hero } from "@/components/home/Hero";
 import { About } from "@/components/home/About";
 import { Skills } from "@/components/home/Skills";
@@ -6,6 +7,10 @@ import { Experience } from "@/components/home/Experience";
 import { Stack } from "@/components/home/Stack";
 import { Contact } from "@/components/home/Contact";
 import { siteConfig } from "@/lib/site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const personJsonLd = {
   "@context": "https://schema.org",
@@ -46,7 +51,7 @@ const websiteJsonLd = {
   "@id": `${siteConfig.url}/#website`,
   name: `${siteConfig.name} — Portfolio`,
   url: siteConfig.url,
-  inLanguage: "en",
+  inLanguage: "en-IN",
   publisher: { "@id": `${siteConfig.url}/#person` },
 };
 
